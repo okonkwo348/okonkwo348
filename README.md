@@ -1,32 +1,113 @@
-# Emmanuel Okonkwo
+# Hi, I'm Emmanuel Okonkwo 👋
 
-Backend Developer · Python · Django REST Framework · Go
+**Backend Developer | Python & Django | Go | AI-Assisted Software Engineering**
 
-I build backend applications and APIs, with a focus on HTTP services, data models, and practical software engineering. I'm currently developing my skills through independent projects, collaborative contributions, and the Learn2earn AI-native full-stack program.
+I'm a software developer focused on building backend systems, REST APIs, and practical applications that solve real-world problems.
 
-**Backend Engineering · Python & Django**  
-[Eden Marriage](https://github.com/okonkwo348/Marriage-MVP-Project) · Django marriage education platform with lessons, quiz scoring, progress tracking, mentorship booking, and DeepSeek-powered quiz generation with a fallback.  
-[E-commerce REST API](https://github.com/okonkwo348/E-commerce-) · Django REST Framework project exploring product listing, user accounts, order records, and PayPal payment initiation and confirmation.  
-[School Management System](https://github.com/okonkwo348/School-Management-System) · School management API exploring relational models, enrollment, nested serializers, and Django REST Framework.  
-[BookList](https://github.com/okonkwo348/bookList) · Book management REST API with CRUD operations, serialization, and token authentication.  
-[Backend Wizards — Stage 0](https://github.com/okonkwo348/backendwizard-stage0) · Django API returning developer information and UTC timestamps, with external cat-fact retrieval and fallback handling.  
-[Numbers API](https://github.com/okonkwo348/numbersAPI) · Number classification API covering mathematical properties, input validation, and an external Numbers API integration.  
-[JSON Information Display](https://github.com/okonkwo348/Json-Information-display) · Small Django JSON endpoint returning developer information and a timestamp.
+My primary tools are **Python, Django, Django REST Framework, and Go**. I'm also exploring AI integration, database design, systems programming, and software architecture.
 
-**Go & Systems Programming**  
-[ASCII Art Web](https://github.com/okonkwo348/ascii-art-web) · Go HTTP application that renders text as ASCII art using selectable banners, templates, and text export.  
-[ASCII Art Web Recode](https://acad.learn2earn.ng/git/emokonkwo/ascii-art-web-recode.git) · Go web-server exercise focused on handlers, templates, validation, and separating rendering logic from HTTP concerns.
+I enjoy understanding how systems work, improving existing implementations, and turning ideas into reliable applications.
 
-**AI & Learning Tools**  
-[Study Companion](https://github.com/okonkwo348/ai-engineering-learning-log/tree/main/study_companion) · Python command-line study assistant integrating the Gemini API and JSON-based persistence.
+## 🛠️ Technical Skills
 
-**Collaborative Contributions**  
-[CuratED — merged pull request](https://github.com/Techies-Collab-and-Upskill-Live-Project/CuratED/pull/14) · Implemented an authenticated watched-video history endpoint with per-user Django ORM filtering.  
-[BizEase — code contribution](https://github.com/Techies-Collab-and-Upskill-Live-Project/bizease-web-backend/commit/1e7af4d8500b88b15f5530b7d8a412197d80c347) · Contributed to Django account models, serializers, routing, migrations, and authentication-related code.
+**Languages:** Python, Go, JavaScript, SQL
 
-**Currently Exploring**  
-Backend architecture · Go fundamentals · Database design · Testing · Deployment · AI engineering · Robotics
+**Backend:** Django, Django REST Framework, Go `net/http`, REST APIs
+
+**Databases:** PostgreSQL, SQLite
+
+**Tools:** Git, GitHub, Docker, Linux, VS Code
+
+**Currently Learning:** Software testing, system design, AI integration, deployment, and scalable backend architecture
+
+## 🚀 Featured Projects
+
+### Backend Engineering
+
+**[BookList API](https://github.com/okonkwo348/bookList)**  
+A Django REST Framework application for managing books, featuring CRUD endpoints, serializers, and token-based authentication.
+
+**[School Management System](https://github.com/okonkwo348/School-Management-System)**  
+A Django-based school management API exploring relational data models, student and staff management, classes, courses, enrollment, and academic records.
+
+**[E-commerce Application](https://github.com/okonkwo348/E-commerce-)**  
+An e-commerce development project exploring online shopping application architecture and functionality.
+
+**[Marriage MVP Project](https://github.com/okonkwo348/Marriage-MVP-Project)**  
+A Django-based marriage education platform prototype exploring lessons, quizzes, learning progress, and mentorship-related functionality.
+
+**[Numbers API](https://github.com/okonkwo348/numbersAPI)**  
+A Django API for analyzing number properties, including prime, perfect, and Armstrong numbers, with external API integration.
+
+**[Backend Wizards — Stage 0](https://github.com/okonkwo348/backendwizard-stage0)**  
+A Django API endpoint returning developer information, a UTC timestamp, and data from an external Cat Facts API.
+
+### Go & Systems Programming
+
+**[ASCII Art Web](https://github.com/okonkwo348/ascii-art-web)**  
+A Go web application that generates ASCII art from user input using HTTP handlers, templates, and selectable text banners.
+
+**[Market Assistant — Go Backend](https://github.com/okonkwo348/market-assistant)**  
+An experimental Go backend exploring PostgreSQL integration, authentication, HTTP APIs, and service-oriented application structure.
+
+*Status: In development.*
+
+### AI & Applied Engineering
+
+**[Study Companion](https://github.com/okonkwo348/ai-engineering-learning-log/tree/main/study_companion)**  
+A Python command-line study assistant exploring Gemini API integration and JSON-based learning data persistence.
+
+**[Studio AI](https://github.com/okonkwo348/studio_ai)**  
+An AI-assisted application project developed as part of my exploration of AI-powered software development.
+
+**[Communication Converter](https://github.com/okonkwo348/communication_converter)**  
+An AI-assisted software project exploring communication transformation workflows.
+
+**[Market Assist — WhatsApp Business Assistant](https://github.com/okonkwo348/market-assist)**  
+A developing business assistant designed to help small-scale traders record purchases, sales, expenses, and inventory, with the goal of generating useful daily and weekly business reports through WhatsApp.
+
+Built around Django, structured financial records, inventory calculations, and conversational interaction.
+
+*Status: In development. WhatsApp integration and end-to-end functionality are not yet verified.*
+
+## 🤝 Collaborative Contributions
+
+**[CuratED — Techies Collab](https://github.com/Techies-Collab-and-Upskill-Live-Project/CuratED/pull/14)**  
+Contributed an authenticated watched-video history API using Django REST Framework, including user-scoped queries and response serialization.
+
+**[BizEase — Techies Collab](https://github.com/Techies-Collab-and-Upskill-Live-Project/bizease-web-backend/commit/1e7af4d8500b88b15f5530b7d8a412197d80c347)**  
+Contributed backend account-related components, including models, serializers, views, routes, and authentication-related functionality.
+
+**MyHousePadi**  
+Contributed to a collaborative property platform, working on selected Django application improvements involving property images, template routing, and frontend integration.
+
+## 📚 Engineering Journey
+
+I'm continuously developing my skills through projects, technical challenges, and collaborative engineering.
+
+My current areas of focus include:
+
+- Writing reliable, testable backend applications.
+- Improving API design and database modeling.
+- Learning Go for backend and systems development.
+- Understanding and validating AI-generated code.
+- Building practical applications for real users.
+- Developing stronger software architecture and deployment skills.
+
+**[AI Engineering Learning Log](https://github.com/okonkwo348/ai-engineering-learning-log)** — Notes, experiments, and learning projects.
+
+## 🌱 Beyond Software
+
+I have an academic background in **Metallurgical and Materials Engineering** and a long-term interest in **robotics engineering**.
+
+I'm particularly interested in the intersection of software, AI, and real-world engineering systems.
+
+## 📫 Connect With Me
+
+- **Portfolio:** [okonkwo348.github.io](https://okonkwo348.github.io/)
+- **LinkedIn:** [Emmanuel Okonkwo](https://www.linkedin.com/in/okonkwo-emmanuel-chisom-34172123a/)
+- **Email:** okonkwoemmanuel348@gmail.com
 
 ---
 
-[Portfolio](https://okonkwo348.github.io/) · [LinkedIn](https://www.linkedin.com/in/okonkwo-emmanuel-chisom-34172123a) · [Email](mailto:okonkwoemmanuel348@gmail.com)
+*Building, learning, testing, and improving — one project at a time.*
