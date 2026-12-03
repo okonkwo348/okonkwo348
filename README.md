@@ -33,9 +33,6 @@ A Django-based school management API exploring relational data models, student a
 **[E-commerce Application](https://github.com/okonkwo348/E-commerce-)**  
 An e-commerce development project exploring online shopping application architecture and functionality.
 
-**[Marriage MVP Project](https://github.com/okonkwo348/Marriage-MVP-Project)**  
-A Django-based marriage education platform prototype exploring lessons, quizzes, learning progress, and mentorship-related functionality.
-
 **[Numbers API](https://github.com/okonkwo348/numbersAPI)**  
 A Django API for analyzing number properties, including prime, perfect, and Armstrong numbers, with external API integration.
 
@@ -56,6 +53,9 @@ An experimental Go backend exploring PostgreSQL integration, authentication, HTT
 
 **[Study Companion](https://github.com/okonkwo348/ai-engineering-learning-log/tree/main/study_companion)**  
 A Python command-line study assistant exploring Gemini API integration and JSON-based learning data persistence.
+
+**[Marriage MVP Project](https://github.com/okonkwo348/Marriage-MVP-Project)**  
+Django marriage education platform with lessons, quiz scoring, progress tracking, mentorship booking, and Gemini AI-powered quiz generation with a fallback.
 
 **[Studio AI](https://github.com/okonkwo348/studio_ai)**  
 An AI-assisted application project developed as part of my exploration of AI-powered software development.
